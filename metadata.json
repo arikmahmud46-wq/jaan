@@ -1,0 +1,6 @@
+{
+  "name": "StudyHub - Secret Chat",
+  "description": "Connect with study partners secretly and coordinate learning sessions with real-time tools",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
